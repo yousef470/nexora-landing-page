@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>500 Server Error</title>
+  <link rel="stylesheet" href="dash.css" />
+</head>
+<body>
+  <div class="error-page">
+    <h1>500</h1>
+    <h2>Something Went Wrong</h2>
+    <p>Oops! There was a problem with the server.</p>
+    <a href="index.html" class="btn-cta">Go Back Home</a>
+  </div>
+</body>
+</html>

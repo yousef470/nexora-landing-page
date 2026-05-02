@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Nexora - A premium, modern AI SaaS template built for startups and innovators."
+    />
+    <title>Nexora | Powering the Next Intelligence</title>
+
+    <link rel="stylesheet" href="assets/css/app.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <nav>
+          <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+          <a href="#features" data-en="Features" data-ar="المميزات">Features</a>
+          <a href="#pricing" data-en="Pricing" data-ar="الأسعار">Pricing</a>
+          <a href="#testimonials" data-en="Testimonials" data-ar="آراء العملاء"
+            >Testimonials</a
+          >
+          <a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+          <a href="setting.html" data-en="Settings" data-ar="الإعدادات"
+            >Settings</a
+          >
+        </nav>
+      </aside>
+
+      <div class="overlay"></div>
+
+      <header class="navbar">
+        <button class="side-btn" id="toggleSidebar">☰</button>
+        <h1 class="logo">Nex<span>ora</span></h1>
+
+        <div class="links">
+          <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+          <a href="#features" data-en="Features" data-ar="المميزات">Features</a>
+          <a href="#pricing" data-en="Pricing" data-ar="الأسعار">Pricing</a>
+          <a href="#testimonials" data-en="Testimonials" data-ar="آراء العملاء"
+            >Testimonials</a
+          >
+          <a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+        </div>
+
+        <div class="navbar-buttons">
+          <button id="langToggle">EN</button>
+          <button id="themeToggle">🌙</button>
+          <button
+            id="logoutBtn"
+            data-en="Logout"
+            data-ar="تسجيل الخروج"
+            onclick="logout()"
+          >
+            Logout
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section id="home" class="section hero-section">
+          <h1
+            data-en="Manage Your Clients & Projects in One Simple Dashboard"
+            data-ar="إدارة عملائك ومشاريعك من مكان واحد بسهولة"
+          >
+            Manage Your Clients & Projects in One Simple Dashboard
+          </h1>
+
+          <p
+            data-en="A powerful system built for agencies to track clients, manage projects, and monitor progress — all in one place."
+            data-ar="نظام متكامل مصمم للشركات لإدارة العملاء والمشاريع ومتابعة التقدم بسهولة من مكان واحد"
+          >
+            A powerful system built for agencies to track clients, manage
+            projects, and monitor progress — all in one place.
+          </p>
+<div class="btns-group">
+<a
+            href="dashboard.html"
+            class="btn-cta"
+            data-en="View Live Dashboard"
+            data-ar="تجربة لوحة التحكم"
+          >
+            View Live Dashboard
+          </a>
+
+          <a
+            href="#pricing"
+            class="btn-secondary"
+            data-en="Get This System"
+            data-ar="احصل على النظام"
+          >
+            Get This System
+          </a>
+</div>
+          
+        </section>
+
+   <section class="section reveal">
+  <div class="pain-box">
+    
+    <h2
+      data-en="Still Managing Clients on WhatsApp & Excel?"
+      data-ar="لسه بتدير عملائك على واتساب و إكسل؟"
+    >
+      Still Managing Clients on WhatsApp & Excel?
+    </h2>
+
+    <p
+      data-en="Stop the chaos. Nexora helps you organize clients, projects, and progress in one clean dashboard."
+      data-ar="وقف العشوائية و اجمع كل حاجة في لوحة تحكم واحدة منظمة"
+    >
+      Stop the chaos. Nexora helps you organize clients, projects, and
+      progress in one clean dashboard.
+    </p>
+
+    <!-- NEW CTA -->
+    <a href="#pricing"
+       class="btn-cta"
+       data-en="See Pricing"
+       data-ar="شوف الأسعار">
+       See Pricing
+    </a>
+
+  </div>
+</section>
+
+
+        <section id="features" class="section features-section reveal">
+          <h2 data-en="Powerful Features" data-ar="مميزات قوية">
+            Powerful Features
+          </h2>
+
+          <div class="grid">
+            <div class="feature-card fade-up">
+              <div class="icon"><i class="fas fa-users"></i></div>
+              <h3 data-en="Client Management" data-ar="إدارة العملاء">
+                Client Management
+              </h3>
+              <p
+                data-en="Add and manage all your clients easily in one place."
+                data-ar="إضافة وإدارة جميع العملاء بسهولة في مكان واحد"
+              >
+                Add and manage all your clients easily in one place.
+              </p>
+            </div>
+
+            <div class="feature-card fade-up">
+              <div class="icon"><i class="fas fa-tasks"></i></div>
+              <h3 data-en="Project Tracking" data-ar="متابعة المشاريع">
+                Project Tracking
+              </h3>
+              <p
+                data-en="Track progress and update project status with ease."
+                data-ar="متابعة تقدم المشروع وتحديث حالته بسهولة"
+              >
+                Track progress and update project status with ease.
+              </p>
+            </div>
+
+            <div class="feature-card fade-up">
+              <div class="icon"><i class="fas fa-chart-line"></i></div>
+              <h3 data-en="Dashboard Overview" data-ar="لوحة تحكم شاملة">
+                Dashboard Overview
+              </h3>
+              <p
+                data-en="Get a clear overview of all your clients and projects."
+                data-ar="عرض شامل وواضح لكل العملاء والمشاريع"
+              >
+                Get a clear overview of all your clients and projects.
+              </p>
+            </div>
+          </div>
+        </section>
+<section class="how-section reveal">
+  <h2>How It Works</h2>
+
+  <div class="how-grid">
+
+    <div class="how-card">
+      <div class="how-top">
+        <span class="icon">👥</span>
+        <span class="num">01</span>
+      </div>
+      <h3>Add Clients</h3>
+      <p>Easily add and manage all your clients in one organized place.</p>
+    </div>
+
+    <div class="how-card">
+      <div class="how-top">
+        <span class="icon">📁</span>
+        <span class="num">02</span>
+      </div>
+      <h3>Create Projects</h3>
+      <p>Create and assign projects to clients with clear structure.</p>
+    </div>
+
+    <div class="how-card">
+      <div class="how-top">
+        <span class="icon">📊</span>
+        <span class="num">03</span>
+      </div>
+      <h3>Track Progress</h3>
+      <p>Monitor project progress and update status in real-time.</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- Pricing Section -->
+<section id="pricing" class="section pricing-section reveal">
+  <h2
+    data-en="Simple & Flexible Pricing"
+    data-ar="خطط تسعير بسيطة ومرنة"
+  >
+    Simple & Flexible Pricing
+  </h2>
+
+  <div class="grid">
+    <!-- Starter -->
+    <div class="card pricing-card fade-up">
+      <h3 data-en="Starter" data-ar="الخطة الأساسية">Starter</h3>
+
+      <p class="price">
+        $19<span data-en="/month" data-ar="/شهريًا">/month</span>
+      </p>
+
+      <ul>
+        <li
+          data-en="Manage up to 10 clients"
+          data-ar="إدارة حتى 10 عملاء"
+        >
+          Manage up to 10 clients
+        </li>
+
+        <li
+          data-en="Basic project tracking"
+          data-ar="متابعة المشاريع بشكل أساسي"
+        >
+          Basic project tracking
+        </li>
+
+        <li
+          data-en="Simple dashboard view"
+          data-ar="لوحة تحكم بسيطة"
+        >
+          Simple dashboard view
+        </li>
+      </ul>
+
+      <button
+        class="btn-primary"
+        data-en="Get Started"
+        data-ar="ابدأ الآن"
+      >
+        Get Started
+      </button>
+    </div>
+
+    <!-- Pro -->
+    <div class="card pricing-card highlight fade-up">
+      <span
+        class="badge"
+        data-en="Most Popular"
+        data-ar="الأكثر استخدامًا"
+      >
+        Most Popular
+      </span>
+
+      <h3 data-en="Pro" data-ar="الخطة الاحترافية">Pro</h3>
+
+      <p class="price">
+        $49<span data-en="/month" data-ar="/شهريًا">/month</span>
+      </p>
+
+      <ul>
+        <li
+          data-en="Unlimited clients"
+          data-ar="عملاء غير محدودين"
+        >
+          Unlimited clients
+        </li>
+
+        <li
+          data-en="Full project management"
+          data-ar="إدارة كاملة للمشاريع"
+        >
+          Full project management
+        </li>
+
+        <li
+          data-en="Advanced dashboard & analytics"
+          data-ar="لوحة تحكم وتحليلات متقدمة"
+        >
+          Advanced dashboard & analytics
+        </li>
+
+        <li
+          data-en="Priority support"
+          data-ar="دعم ذو أولوية"
+        >
+          Priority support
+        </li>
+      </ul>
+
+      <button
+        class="btn-primary"
+        data-en="Upgrade to Pro"
+        data-ar="الترقية إلى الاحترافي"
+      >
+        Upgrade to Pro
+      </button>
+    </div>
+
+    <!-- Enterprise -->
+    <div class="card pricing-card fade-up">
+      <h3 data-en="Enterprise" data-ar="خطة الشركات">
+        Enterprise
+      </h3>
+
+      <p class="price" data-en="Custom Pricing" data-ar="تسعير مخصص">
+        Custom Pricing
+      </p>
+
+      <ul>
+        <li
+          data-en="Everything in Pro"
+          data-ar="كل مميزات الخطة الاحترافية"
+        >
+          Everything in Pro
+        </li>
+
+        <li
+          data-en="Custom features & integrations"
+          data-ar="مميزات وتكاملات مخصصة"
+        >
+          Custom features & integrations
+        </li>
+
+        <li
+          data-en="Dedicated support"
+          data-ar="دعم مخصص"
+        >
+          Dedicated support
+        </li>
+
+        <li
+          data-en="Team & multi-user access"
+          data-ar="إدارة فريق وصلاحيات متعددة"
+        >
+          Team & multi-user access
+        </li>
+      </ul>
+
+      <button
+        class="btn-primary"
+        data-en="Contact Sales"
+        data-ar="تواصل مع المبيعات"
+      >
+        Contact Sales
+      </button>
+    </div>
+  </div>
+</section>
+
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="testimonials-section reveal">
+  <h2
+    data-en="Trusted by Agencies & Freelancers"
+    data-ar="موثوق به من الشركات والمستقلين"
+  >
+    Trusted by Agencies & Freelancers
+  </h2>
+
+  <div class="testimonials-wrapper">
+    <!-- Testimonial 1 -->
+    <div class="testimonial-card active">
+      <div class="user">
+        <img src="assets/images/253.png" alt="" />
+        <div>
+          <h4 data-en="Sara Mohamed" data-ar="سارة محمد">
+            Sara Mohamed
+          </h4>
+          <span
+            data-en="Marketing Agency Owner"
+            data-ar="صاحبة شركة تسويق"
+          >
+            Marketing Agency Owner
+          </span>
+        </div>
+      </div>
+
+      <p
+        data-en="“This system completely changed how we manage clients. Everything is now organized in one dashboard.”"
+        data-ar="“النظام ده غير طريقة إدارتنا للعملاء بالكامل. كل حاجة بقت منظمة في لوحة تحكم واحدة.”"
+      >
+        “This system completely changed how we manage clients. Everything is now organized in one dashboard.”
+      </p>
+    </div>
+
+    <!-- Testimonial 2 -->
+    <div class="testimonial-card">
+      <div class="user">
+        <img src="assets/images/250.png" alt="" />
+        <div>
+          <h4 data-en="Ahmed Ali" data-ar="أحمد علي">Ahmed Ali</h4>
+          <span
+            data-en="Freelancer"
+            data-ar="مستقل"
+          >
+            Freelancer
+          </span>
+        </div>
+      </div>
+
+      <p
+        data-en="“I used to manage everything on WhatsApp and Excel. Now I have a real system that saves me hours daily.”"
+        data-ar="“كنت بدير شغلي على واتساب وإكسل، دلوقتي عندي نظام حقيقي بيوفر عليا ساعات يوميًا.”"
+      >
+        “I used to manage everything on WhatsApp and Excel. Now I have a real system that saves me hours daily.”
+      </p>
+    </div>
+
+    <!-- Testimonial 3 -->
+    <div class="testimonial-card">
+      <div class="user">
+        <img src="assets/images/251.png" alt="" />
+        <div>
+          <h4 data-en="Omar Hassan" data-ar="عمر حسن">Omar Hassan</h4>
+          <span
+            data-en="Startup Founder"
+            data-ar="مؤسس شركة ناشئة"
+          >
+            Startup Founder
+          </span>
+        </div>
+      </div>
+
+      <p
+        data-en="“Clean, simple, and exactly what we needed to manage projects and track progress.”"
+        data-ar="“نظام بسيط ونظيف وده بالظبط اللي كنا محتاجينه لإدارة المشاريع ومتابعة التقدم.”"
+      >
+        “Clean, simple, and exactly what we needed to manage projects and track progress.”
+      </p>
+    </div>
+  </div>
+
+  <div class="dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+
+<!-- FINAL CTA (جديد مهم جداً) -->
+<section class="final-cta">
+  <div class="cta-box">
+
+    <h2 data-en="Start Managing Your Clients Like a Pro"
+        data-ar="ابدأ إدارة عملائك باحترافية">
+      Start Managing Your Clients Like a Pro
+    </h2>
+
+    <p class="cta-subtitle"
+       data-en="Everything you need to manage clients and projects in one system."
+       data-ar="كل ما تحتاجه لإدارة العملاء والمشاريع في نظام واحد">
+      Everything you need to manage clients and projects in one system.
+    </p>
+
+    <a href="dashboard.html" class="btn-buy"
+       data-en="Try Live Demo"
+       data-ar="جرب النظام الآن">
+      Try Live Demo
+    </a>
+
+  </div>
+</section>
+
+
+
+
+        <section id="contact" class="page-section contact-section reveal">
+          <div class="section-inner">
+            <h2
+              data-en="Let’s Build the Future with AI"
+              data-ar="لنَبْنِ مستقبل الذكاء الاصطناعي معًا"
+            >
+              Let’s Build the Future with AI
+            </h2>
+            <div class="contact-wrapper">
+              <div class="contact-card">
+                <h3 data-en="Send a Message" data-ar="أرسل رسالة">
+                  Send a Message
+                </h3>
+                <form class="contact-form">
+                  <input type="text" placeholder="Your Name" />
+                  <input type="email" placeholder="Email Address" />
+                  <textarea
+                    placeholder="Tell us about your AI project..."
+                  ></textarea>
+                  <button class="btn-primary">Send Message</button>
+                </form>
+              </div>
+
+              <div class="contact-info-box">
+                <h3 data-en="Contact Information" data-ar="معلومات التواصل">
+                  Contact Information
+                </h3>
+                <p>📧 [Insert Email Here]</p>
+                <p>📞 [Insert Phone Number]</p>
+                <p>📍 Remote Team</p>
+                <div class="contact-socials">
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <a class="whatsapp" href="https://wa.me/[YourNumber]" target="_blank"
+        >💬</a
+      >
+    </div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-logo">
+          <h3>Nexora</h3>
+          <p>
+            Modern AI-powered SaaS template built for startups and innovators.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 Nexora. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

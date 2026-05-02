@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexora Dash Documentation</title>
+
+<style>
+:root {
+  --primary: #2563EB;
+  --dark: #0F172A;
+  --light-bg: #F8FAFC;
+  --text: #1E293B;
+  --border: #E2E8F0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  background: var(--light-bg);
+  color: var(--text);
+}
+
+.sidebar {
+  width: 260px;
+  background: var(--dark);
+  color: white;
+  padding: 30px 20px;
+  height: 100vh;
+  position: fixed;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: #cbd5e1;
+  text-decoration: none;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.sidebar a:hover {
+  color: white;
+}
+
+.content {
+  margin-left: 260px;
+  padding: 40px;
+  width: 100%;
+}
+
+section {
+  margin-bottom: 50px;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: var(--primary);
+}
+
+p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+code {
+  background: #e2e8f0;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+pre {
+  background: #0F172A;
+  color: #f1f5f9;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Nexora Dash</h2>
+  <a href="#intro">Introduction</a>
+  <a href="#features">Features</a>
+  <a href="#installation">Installation</a>
+  <a href="#structure">Folder Structure</a>
+  <a href="#customization">Customization</a>
+  <a href="#support">Support</a>
+</div>
+
+<div class="content">
+
+<section id="intro">
+<h1>Nexora Dash Documentation</h1>
+<p><strong>Version 1.0.0</strong></p>
+<p>Nexora Dash is a modern SaaS admin dashboard template built with pure HTML, CSS, and JavaScript.</p>
+</section>
+
+<section id="features">
+<h2>Features</h2>
+<ul>
+<li>Fully Responsive Layout</li>
+<li>Balanced Light & Dark Modes</li>
+<li>RTL Support</li>
+<li>Lightweight – No Heavy Framework</li>
+<li>Error Pages Included</li>
+</ul>
+</section>
+
+<section id="installation">
+<h2>Installation</h2>
+<p>1. Download the ZIP file</p>
+<p>2. Extract the files</p>
+<p>3. Open <code>index.html</code> in your browser</p>
+<p>No build tools required.</p>
+</section>
+
+<section id="structure">
+<h2>Folder Structure</h2>
+<pre>
+Nexora-Dash/
+│
+├── HTML/
+├── assets/
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── scss/
+└── Documentation/
+</pre>
+</section>
+
+<section id="customization">
+<h2>Customization</h2>
+
+<p><strong>Change Primary Color:</strong></p>
+<pre>
+$primary-color: #2563EB;
+</pre>
+
+<p><strong>Enable Dark Mode:</strong></p>
+<pre>
+&lt;body class="dark"&gt;
+</pre>
+
+<p><strong>Enable RTL:</strong></p>
+<pre>
+&lt;html dir="rtl"&gt;
+</pre>
+
+</section>
+
+<section id="support">
+<h2>Support</h2>
+<p>Email: support@nexoraui.com</p>
+<p>Response time: 24–48 hours.</p>
+</section>
+
+</div>
+
+</body>
+</html>

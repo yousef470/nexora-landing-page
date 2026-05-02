@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SaaS Metrics Dashboard</title>
+    <link rel="stylesheet" href="assets/css/dash.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div class="dashboard-wrapper">
+      <aside class="dashboard-sidebar">
+        <div class="sidebar-logo">
+          <!-- تغيير الاسم ليعبر عن منصة SaaS -->
+          <h1 class="logo">SaaS<span>Flow</span></h1>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="#stats" class="active" data-en="Overview" data-ar="نظرة عامة"
+            ><i class="fas fa-th-large"></i> <span>Overview</span></a
+          >
+          <a href="#subscriptions" data-en="Subscriptions" data-ar="الاشتراكات"
+            ><i class="fas fa-users"></i> <span>Subscriptions</span></a
+          >
+          <a href="#billing" data-en="Billing" data-ar="الفواتير"
+            ><i class="fas fa-credit-card"></i> <span>Billing</span></a
+          >
+          <a href="setting.html" data-en="Settings" data-ar="الإعدادات">
+            <i class="fas fa-cog"></i> Settings
+          </a>
+        </nav>
+        <a href="index.html" class="back-home-btn">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>Back to Home</span>
+        </a>
+      </aside>
+
+      <main class="dashboard-main">
+        <header class="dashboard-navbar">
+          <h2 class="title" data-en="SaaS Insights" data-ar="تحليلات المنصة">
+            SaaS Insights
+          </h2>
+          <div style="flex-grow: 1"></div>
+          <div class="navbar-buttons">
+            <button class="btn-cta" id="langToggle">EN</button>
+            <button class="btn-cta" id="themeToggle">🌙</button>
+          </div>
+          <div class="user-menu">
+            <span id="user-display">Loading...</span>
+            <img
+              id="user-avatar"
+              src="https://ui-avatars.com/api/?name=Admin&background=random"
+              alt="User"
+            />
+          </div>
+
+       
+        </header>
+
+        <!-- الإحصائيات الخاصة بـ SaaS (MRR, Churn, ARPU) -->
+        <section id="stats" class="dashboard-cards">
+          <!-- CARD 1: MRR (Monthly Recurring Revenue) -->
+          <div class="card premium-card">
+            <div class="card-details">
+              <h3 data-en="Monthly Revenue (MRR)" data-ar="الإيرادات الشهرية">
+                Monthly Revenue (MRR)
+              </h3>
+              <div class="value">$42,500</div>
+              <div class="trend up">+15%</div>
+            </div>
+            <div class="progress-circle-wrapper">
+              <svg class="progress-ring" width="80" height="80">
+                <circle
+                  class="progress-ring__background"
+                  stroke="#f1f5f9"
+                  stroke-width="8"
+                  fill="transparent"
+                  r="34"
+                  cx="40"
+                  cy="40"
+                />
+                <circle
+                  class="progress-ring__fill"
+                  stroke="#10b981"
+                  stroke-width="8"
+                  fill="transparent"
+                  r="34"
+                  cx="40"
+                  cy="40"
+                />
+              </svg>
+              <span class="progress-label">92%</span>
+            </div>
+          </div>
+
+          <!-- CARD 2: Active Subscriptions -->
+          <div class="card premium-card">
+            <div class="card-details">
+              <h3 data-en="Active Users" data-ar="المستخدمين النشطين">
+                Active Users
+              </h3>
+              <div class="value">1,240</div>
+              <div class="trend up">+5.4%</div>
+            </div>
+            <div class="progress-circle-wrapper">
+              <svg class="progress-ring" width="80" height="80">
+                <circle
+                  class="progress-ring__background"
+                  stroke="#f1f5f9"
+                  stroke-width="8"
+                  fill="transparent"
+                  r="34"
+                  cx="40"
+                  cy="40"
+                />
+                <circle
+                  class="progress-ring__fill"
+                  stroke="#3b82f6"
+                  stroke-width="8"
+                  fill="transparent"
+                  r="34"
+                  cx="40"
+                  cy="40"
+                />
+              </svg>
+              <span class="progress-label">75%</span>
+            </div>
+          </div>
+
+          <!-- CARD 3: Churn Rate -->
+          <div class="card premium-card">
+            <div class="card-details">
+              <h3 data-en="Churn Rate" data-ar="معدل الإلغاء">Churn Rate</h3>
+              <div class="value">2.1%</div>
+              <div class="trend down">-0.5%</div>
+            </div>
+            <div class="progress-circle-wrapper">
+              <svg class="progress-ring" width="80" height="80">
+                <circle
+                  class="progress-ring__background"
+                  stroke="#f1f5f9"
+                  stroke-width="8"
+                  fill="transparent"
+                  r="34"
+                  cx="40"
+                  cy="40"
+                />
+                <circle
+                  class="progress-ring__fill"
+                  stroke="#ef4444"
+                  stroke-width="8"
+                  fill="transparent"
+                  r="34"
+                  cx="40"
+                  cy="40"
+                />
+              </svg>
+              <span class="progress-label">12%</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="dashboard-charts">
+          <div class="chart-card">
+            <h3 data-en="Revenue Growth" data-ar="نمو الإيرادات">
+              Revenue Growth
+            </h3>
+            <canvas id="revenueChart"></canvas>
+          </div>
+          <div class="chart-card">
+            <h3 data-en="Plan Distribution" data-ar="توزيع الخطط">
+              Plan Distribution
+            </h3>
+            <canvas id="usageChart"></canvas>
+          </div>
+        </section>
+
+        <!-- تغيير قسم المشاريع إلى قسم العملاء/الاشتراكات -->
+        <section id="projects" class="dashboard-table-premium">
+          <div class="section-header">
+            <div class="title-group">
+              <h3 data-en="Recent Subscriptions" data-ar="الاشتراكات الأخيرة">
+                Recent Subscriptions
+              </h3>
+              <p
+                class="subtitle"
+                data-en="Monitor your latest customer upgrades"
+                data-ar="مراقبة أحدث ترقيات العملاء"
+              >
+                Monitor your latest customer upgrades
+              </p>
+            </div>
+            <div class="search-wrapper">
+              <i class="fas fa-search search-icon"></i>
+              <input
+                type="text"
+                id="projectSearch"
+                class="premium-search"
+                placeholder="Search customers..."
+              />
+            </div>
+          </div>
+
+          <div class="table-container">
+            <table class="premium-table">
+              <thead>
+                <tr>
+                  <th data-en="Customer" data-ar="العميل">Customer</th>
+                  <th data-en="Plan" data-ar="الخطة">Plan</th>
+                  <th data-en="Billing Cycle" data-ar="دورة الفوترة">
+                    Billing Cycle
+                  </th>
+                  <th data-en="Usage" data-ar="الاستهلاك">Usage</th>
+                  <th data-en="Actions" data-ar="إجراءات">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="user-info">
+                      <img
+                        src="https://ui-avatars.com/api/?name=Tech+Corp&background=random"
+                        alt="Client"
+                      />
+                      <span>Tech Corp Solutions</span>
+                    </div>
+                  </td>
+                  <td><span class="status-pill active">Enterprise</span></td>
+                  <td>Monthly</td>
+                  <td>
+                    <div class="progress-wrapper">
+                      <div class="progress-info"><span>85%</span></div>
+                      <div class="progress-track">
+                        <div class="progress-fill" style="width: 85%"></div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <button class="action-btn view">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="user-info">
+                      <img
+                        src="https://ui-avatars.com/api/?name=John+Doe&background=random"
+                        alt="Client"
+                      />
+                      <span>John Doe</span>
+                    </div>
+                  </td>
+                  <td><span class="status-pill pending">Pro Plan</span></td>
+                  <td>Annual</td>
+                  <td>
+                    <div class="progress-wrapper">
+                      <div class="progress-info"><span>40%</span></div>
+                      <div class="progress-track">
+                        <div class="progress-fill" style="width: 40%"></div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <button class="action-btn view">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- نشاطات الـ SaaS (دفع، ترقية، إلغاء) -->
+        <section id="activity" class="dashboard-activity-premium">
+          <div class="section-header">
+            <h3>Recent System Activity</h3>
+            <button class="btn-outline">View All Logs</button>
+          </div>
+          <div class="activity-timeline">
+            <div class="activity-item">
+              <div class="activity-status-icon success">
+                <i class="fas fa-check"></i>
+              </div>
+              <div class="activity-content">
+                <p>
+                  <strong>Payment Received</strong>: Invoice #INV-2024 from
+                  <span class="highlight">Global Logistics</span>
+                </p>
+                <span class="activity-time">5 mins ago</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="activity-status-icon upload">
+                <i class="fas fa-arrow-up"></i>
+              </div>
+              <div class="activity-content">
+                <p>
+                  <strong>Plan Upgrade</strong>:
+                  <span class="highlight">Sarah Jenkins</span> moved from Free
+                  to Pro
+                </p>
+                <span class="activity-time">1 hour ago</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="dashboard-footer">
+          <p>&copy; 2026 SaaSFlow Platform.</p>
+        </footer>
+      </main>
+    </div>
+    <script src="assets/js/dash.js"></script>
+  </body>
+</html>
